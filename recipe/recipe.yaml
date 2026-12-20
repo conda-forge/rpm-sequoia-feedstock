@@ -28,7 +28,7 @@ requirements:
     - ${{ compiler('rust') }}
     - ${{ stdlib('c') }}
     - ${{ compiler('c') }}
-    - pkg-config
+    - pkgconf
     - libclang
     - clang
     - coreutils
@@ -42,7 +42,7 @@ tests:
       - pkg-config rpm-sequoia --libs
     requirements:
       run:
-        - pkg-config
+        - pkgconf
   - package_contents:
       lib:
         - rpm_sequoia
